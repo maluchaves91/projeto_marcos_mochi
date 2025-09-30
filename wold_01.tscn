@@ -1,0 +1,143 @@
+[gd_scene load_steps=16 format=3 uid="uid://dfowafjhyt1t4"]
+
+[ext_resource type="Texture2D" uid="uid://5dd4l2q0s4su" path="res://Seasonal Tilesets/Seasonal Tilesets/2 - Autumn Forest/Terrain (16 x 16).png" id="1_0o1h3"]
+[ext_resource type="Script" uid="uid://bablwnkawfc5j" path="res://character_body_2d.gd" id="2_se6rv"]
+[ext_resource type="Texture2D" uid="uid://db1fm13nw2hc8" path="res://Sprite Pack 2/Sprite Pack 2/2 - Mr. Mochi/Idle (32 x 32).png" id="3_gwxb1"]
+[ext_resource type="Texture2D" uid="uid://y8yjy58l66dv" path="res://Sprite Pack 2/Sprite Pack 2/2 - Mr. Mochi/Jumping (32 x 32).png" id="4_0gy5l"]
+[ext_resource type="Texture2D" uid="uid://bot1agy3n02fi" path="res://Sprite Pack 2/Sprite Pack 2/2 - Mr. Mochi/Running (32 x 32).png" id="5_b1lh5"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pf715"]
+texture = ExtResource("1_0o1h3")
+3:1/0 = 0
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -1.79859, -8, -8, 8, -8, 8, 8, -8, 8, -8, -2.72358)
+5:1/0 = 0
+11:1/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+11:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+15:3/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+11:4/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+11:5/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+4:8/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_k8lkq"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_pf715")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yhjej"]
+atlas = ExtResource("3_gwxb1")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4v8gb"]
+atlas = ExtResource("3_gwxb1")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1qt25"]
+atlas = ExtResource("4_0gy5l")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8um1e"]
+atlas = ExtResource("5_b1lh5")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g6062"]
+atlas = ExtResource("5_b1lh5")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2dlk3"]
+atlas = ExtResource("5_b1lh5")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nid21"]
+atlas = ExtResource("5_b1lh5")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x2yge"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yhjej")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4v8gb")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1qt25")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8um1e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g6062")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2dlk3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nid21")
+}],
+"loop": true,
+"name": &"run",
+"speed": 5.0
+}]
+
+[node name="Wold-01" type="Node2D"]
+
+[node name="TileMap" type="TileMap" parent="."]
+tile_set = SubResource("TileSet_k8lkq")
+format = 2
+layer_0/tile_data = PackedInt32Array(1114112, 262144, 1, 1114113, 262144, 1, 1114114, 262144, 1, 1114115, 262144, 1, 1114116, 262144, 1, 1114117, 262144, 1, 1114118, 262144, 1, 1114119, 262144, 1, 1114120, 262144, 1, 1114121, 262144, 1, 1114122, 262144, 1, 1114123, 262144, 1, 1114124, 262144, 1, 1114125, 262144, 1, 1114126, 262144, 1, 1114127, 262144, 1, 1114128, 262144, 1, 1114129, 262144, 1, 1114130, 262144, 1, 1114131, 262144, 1, 1114132, 262144, 1, 1114133, 262144, 1, 1114134, 262144, 1, 1114135, 262144, 1, 1114136, 262144, 1, 1114137, 262144, 1, 1114138, 262144, 1, 1114139, 262144, 1, 1114140, 262144, 1, 1114141, 262144, 1, 1114142, 262144, 1, 1114143, 262144, 1, 1114144, 262144, 1, 1114145, 262144, 1, 1114146, 262144, 1, 1114147, 262144, 1, 1114148, 262144, 1, 1114149, 262144, 1, 1114150, 262144, 1, 1114151, 262144, 1, 1179648, 262144, 2, 1179649, 262144, 2, 1179650, 262144, 2, 1179651, 262144, 2, 1179652, 262144, 2, 1179653, 262144, 2, 1179654, 262144, 2, 1179655, 262144, 2, 1179656, 262144, 2, 1179657, 262144, 2, 1179658, 262144, 2, 1179659, 262144, 2, 1179660, 262144, 2, 1179661, 262144, 2, 1179662, 262144, 2, 1179663, 262144, 2, 1179664, 262144, 2, 1179665, 262144, 2, 1179666, 262144, 2, 1179667, 262144, 2, 1179668, 262144, 2, 1179669, 262144, 2, 1179670, 262144, 2, 1179671, 262144, 2, 1179672, 262144, 2, 1179673, 262144, 2, 1179674, 262144, 2, 1179675, 262144, 2, 1179676, 262144, 2, 1179677, 262144, 2, 1179678, 262144, 2, 1179679, 262144, 2, 1179680, 262144, 2, 1179681, 262144, 2, 1179682, 262144, 2, 1179683, 262144, 2, 1179684, 262144, 2, 1179685, 262144, 2, 1179686, 262144, 2, 1179687, 262144, 2, 1245223, 262144, 2, 1245222, 262144, 2, 1245221, 262144, 2, 1245220, 262144, 2, 1245219, 262144, 2, 1245218, 262144, 2, 1245217, 262144, 2, 1245216, 262144, 2, 1245215, 262144, 2, 1245214, 262144, 2, 1245213, 262144, 2, 1245212, 262144, 2, 1245211, 262144, 2, 1245210, 262144, 2, 1245209, 262144, 2, 1245208, 262144, 2, 1245207, 262144, 2, 1245206, 262144, 2, 1245205, 262144, 2, 1245204, 262144, 2, 1245203, 262144, 2, 1245202, 262144, 2, 1245201, 262144, 2, 1245200, 262144, 2, 1245199, 262144, 2, 1245198, 262144, 2, 1245184, 262144, 2, 1245185, 262144, 2, 1245186, 262144, 2, 1245187, 262144, 2, 1245188, 262144, 2, 1245189, 262144, 2, 1245190, 262144, 2, 1245191, 262144, 2, 1245192, 262144, 2, 1245193, 262144, 2, 1245194, 262144, 2, 1245195, 262144, 2, 1245196, 262144, 2, 1245197, 262144, 2, 1310719, 262144, 2, 1245183, 262144, 2, 1179647, 262144, 2, 1114111, 262144, 2, 1048575, 262144, 2, 983039, 262144, 2, 917503, 262144, 2, 851967, 262144, 2, 786431, 262144, 2, 720895, 262144, 2, 655359, 262144, 2, 589823, 262144, 2, 524287, 262144, 2, 458751, 262144, 2, 393215, 262144, 2, 327679, 262144, 2, 262143, 262144, 2, 196607, 262144, 2, 131070, 262144, 2, 65534, 262144, 2, 65535, 262144, 2, 131071, 262144, 2, 196606, 262144, 2, 262142, 262144, 2, 327678, 262144, 2, 393214, 262144, 2, 458750, 262144, 2, 524286, 262144, 2, 589822, 262144, 2, 655358, 262144, 2, 720894, 262144, 2, 851966, 262144, 2, 917502, 262144, 2, 983038, 262144, 2, 1048574, 262144, 2, 786430, 262144, 2, 1114110, 262144, 2, 1179646, 262144, 2, 1245182, 262144, 2, 1310718, 262144, 2)
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+script = ExtResource("2_se6rv")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D"]
+position = Vector2(315, 158)
+sprite_frames = SubResource("SpriteFrames_x2yge")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.554195
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D"]
+anchor_mode = 0
+limit_left = -10
+drag_horizontal_enabled = true
+editor_draw_limits = true
+editor_draw_drag_margin = true
